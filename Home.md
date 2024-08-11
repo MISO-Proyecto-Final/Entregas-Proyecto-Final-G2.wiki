@@ -1,4 +1,4 @@
-### Wiki de la ABC Call 🤳🏽 
+### Wiki de la Aplicación _ABC Call_ 🤳🏽 
 
 Los integrantes del grupo son:
 
