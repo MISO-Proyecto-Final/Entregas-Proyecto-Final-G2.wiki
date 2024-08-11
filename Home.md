@@ -1,1 +1,11 @@
-Welcome to the Entregas-Proyecto-Final-G2 wiki!
+### Wiki de la ABC Call 🤳🏽 
+
+Los integrantes del grupo son:
+
+Integrante | Correo Electrónico
+-- | --
+Daniel Jimenez | d.jimenez112@uniandes.edu.co
+Jesús Henríquez | Ja.henriquez@uniandes.edu.co
+Carlos Castillo | c.castillof@uniandes.edu.co
+Santiago Begambre | s.begambre@uniandes.edu.co
+
