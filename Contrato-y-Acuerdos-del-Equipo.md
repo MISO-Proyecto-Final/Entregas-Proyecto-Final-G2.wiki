@@ -9,10 +9,8 @@ Jesús Henríquez | Ja.henriquez@uniandes.edu.co
 Carlos Castillo | c.castillof@uniandes.edu.co
 Santiago Begambre | s.begambre@uniandes.edu.co
 
-### Contrato:
+### Acta de Constitución del Equipo:
 En el siguiente [enlace]() se puede visualizar el acta de constitución del equipo.
-
-_Es importante mencionar que para acceder al documento es necesario iniciar sesión con la cuenta uniandes._
 
 ### Compromisos: 
 
@@ -40,9 +38,9 @@ Viernes | 9pm - 10pm | Slack – Alternativa: Teams o Whatsapp en caso de ser ne
 Sabados | 9am - 12pm | Slack – Alternativa: Teams o Whatsapp en caso de ser necesario
 Domingos | 10am - 1pm | Slack – Alternativa: Teams o Whatsapp en caso de ser necesario
 
-En la primera reunión revisamos cuales son los entregables de la semana y acordamos como abordaremos el trabajo en el transcurso de la semana. 
+En la primera reunión revisamos cuales son las metas y los entregables de la semana y acordamos como abordaremos el trabajo en el transcurso de la semana. 
 
 Todos llegamos en lo posible con el contenido revisado. 
 
-### Video de realización de acuerdos:
+### Video de avances realizados en la semana:
 Para ver el video de click en el siguiente [enlace]() 
