@@ -10,7 +10,7 @@ Carlos Castillo | c.castillof@uniandes.edu.co
 Santiago Begambre | s.begambre@uniandes.edu.co
 
 ### Acta de Constitución del Equipo:
-En el siguiente [enlace]() se puede visualizar el acta de constitución del equipo.
+En el siguiente [enlace](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Acta%20de%20Constitucio%CC%81n%20-%20ABC%20Call%20Grupo%202.pdf) se puede visualizar el acta de constitución del equipo.
 
 ### Compromisos: 
 
