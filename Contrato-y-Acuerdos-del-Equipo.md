@@ -43,4 +43,4 @@ En la primera reunión revisamos cuales son las metas y los entregables de la se
 Todos llegamos en lo posible con el contenido revisado. 
 
 ### Video de avances realizados en la semana:
-Para ver el video de click en el siguiente [enlace]() 
+Para ver el video de click en el siguiente [enlace](https://uniandes.voicethread.com/myvoice/thread/28577180/162038045) 
