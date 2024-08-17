@@ -1,10 +1,10 @@
 ## EDT
 
-- **Formato Árbol**  
+- ### Formato Árbol  
 
 ![image](https://github.com/user-attachments/assets/ed234516-a05d-43be-9d8d-892cd5b9da8a)
 
-- **Formato Tabular**  
+- ### Formato Tabular  
 1. **Planeación y Estimación**
     - 1.1 Definir Épicas y Features (Web y Móvil)
     - 1.2 Crear Acta de Constitución del Proyecto
