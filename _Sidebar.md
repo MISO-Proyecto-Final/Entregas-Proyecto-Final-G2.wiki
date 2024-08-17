@@ -5,5 +5,5 @@
   * [Tablero Jira](https://misw-pf-g2.atlassian.net/jira/software/projects/MISO/boards/1/backlog?epics=visible)
   * [Link al Video de la Semana]()
 
-
-
+#### Semana 2
+  * [EDT ABC Call](EDT-ABC_Call)
