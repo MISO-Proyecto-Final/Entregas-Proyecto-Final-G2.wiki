@@ -6,4 +6,4 @@
   * [Link al Video de la Semana]()
 
 #### Semana 2
-  * [EDT ABC Call](EDT-ABC_Call)
+  * [EDT Arbol Tabular](EDT-Arbol-Tabular)
