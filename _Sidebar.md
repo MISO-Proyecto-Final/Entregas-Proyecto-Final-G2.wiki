@@ -7,9 +7,9 @@
 
 #### Semana 2
   * [EDT Arbol Tabular](EDT-Arbol-Tabular)
-  * [Hoja de Trabajo]()
-  * [Documento de estrategia de pruebas](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Estrategia%20de%20pruebas%20ABCall.pdf)
-  * [Visión de Arquitectura]()
-  * [Board del proyecto]()
+  * [Hoja de Trabajo](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%202/Hoja%20de%20Trabajo%20-%20Objetivos%2C%20Restricciones%20y%20Requisitos%20de%20Calidad.pdf)
+  * [Documento de estrategia de pruebas](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%202/Estrategia%20de%20pruebas%20ABCall.pdf)
+  * [Visión de Arquitectura](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%202/Visi%C3%B3n%20de%20arquitectura.pdf)
+  * [Board del proyecto](https://github.com/orgs/MISO-Proyecto-Final/projects/1)
 
 
