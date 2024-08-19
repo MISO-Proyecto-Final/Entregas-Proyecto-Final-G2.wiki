@@ -7,7 +7,7 @@
 
 #### Semana 2
   * [EDT Arbol Tabular](EDT-Arbol-Tabular)
-  * [Hoja de Trabajo]()
+  * [Hoja de Trabajo](Hoja-de-trabajo)
   * [Documento de estrategia de pruebas]()
   * [Visión de Arquitectura]()
   * [Board del proyecto]()
