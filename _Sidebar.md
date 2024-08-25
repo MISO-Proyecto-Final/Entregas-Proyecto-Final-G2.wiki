@@ -12,4 +12,10 @@
   * [Visión de Arquitectura](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%202/Visi%C3%B3n%20de%20arquitectura.pdf)
   * [Board del proyecto](https://github.com/orgs/MISO-Proyecto-Final/projects/1)
 
+#### Semana 3
+  * [Hoja de trabajo escenarios de calidad]()
+  * [Documento con historias de usuario](https://misw-pf-g2.atlassian.net/jira/software/projects/MISO/boards/1/backlog?epics=visible)
+  * [Documento de estrategia de pruebas]()
+  * [Definición de frameworks y ambientes](Definición-de-frameworks-y-ambientes)
+  * [Board del proyecto](https://github.com/orgs/MISO-Proyecto-Final/projects/1)
 
