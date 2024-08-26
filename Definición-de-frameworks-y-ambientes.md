@@ -31,3 +31,11 @@
 | @nestjs/i18n | Backend | Librería para la internacionalización en NestJS. Permite traducir la aplicación a diferentes idiomas y gestionar las traducciones de manera eficiente. |
 | unittest | Backend | Pruebas unitarias en aplicaciones backend |
 | Class-Validator | Backend | Librería para validar la integridad de los datos recibidos en las solicitudes. |
+
+**e. Ambiente para Desplegar la APP
+
+| Tecnología | Tipo | Propósito |
+|---|---|---|
+| Google Cloud | Plataforma | Despliegue de aplicaciones backend y aplicación web |
+| Terraform | Lenguaje | Desarrollo de infraestructura como código |
+| New Relic | SRE | Monitorización y análisis del rendimiento del sistema
