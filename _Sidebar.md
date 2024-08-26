@@ -14,6 +14,7 @@
 
 #### Semana 3
   * [Hoja de trabajo escenarios de calidad](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%203/Hoja%20de%20Trabajo%20Escenarios%20de%20Calidad.pdf)
+  * [User Story Map](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%203/User%20Story%20Map%20ABCall.pdf)
   * [Documento con historias de usuario](https://misw-pf-g2.atlassian.net/jira/software/projects/MISO/boards/1/backlog?epics=visible)
   * [Documento de estrategia de pruebas](https://github.com/MISO-Proyecto-Final/Entregas-Proyecto-Final-G2/blob/main/Semana%203/Estrategia%20de%20pruebas%20ABCall%20_Semana%203.pdf)
   * [Definición de frameworks y ambientes](Definición-de-frameworks-y-ambientes)
