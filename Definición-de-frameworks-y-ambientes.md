@@ -32,7 +32,7 @@
 | unittest | Backend | Pruebas unitarias en aplicaciones backend |
 | Class-Validator | Backend | Librería para validar la integridad de los datos recibidos en las solicitudes. |
 
-**e. Ambiente para Desplegar la APP
+**e. Ambiente para Desplegar la APP**
 
 | Tecnología | Tipo | Propósito |
 |---|---|---|
